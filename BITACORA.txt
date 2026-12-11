@@ -1,0 +1,59 @@
+# BITÁCORA DE DESARROLLO — MundoAnimal
+
+**Estudiante:** Dariel Casilla  
+**Matrícula:** 2024-2074  
+**Asignatura/sección:** ISW-123-50  
+**Repositorio:** https://github.com/Ing-Dariel-Casilla/ISW123-PF-2024-2074
+
+> Nota: las entradas con fecha se basan en las conversaciones de trabajo recuperadas. No se asignan fechas a tareas cuando no hay una fecha concreta disponible. Antes de entregar, completa o ajusta cualquier detalle que no coincida con tu historial real.
+
+## 24 de noviembre de 2026 — Organización inicial y acceso a datos
+
+- Se definió que MundoAnimal sería una aplicación veterinaria de escritorio desarrollada con C# y Windows Forms.
+- Se acordó utilizar SQL Server como motor de base de datos, en lugar de una base de datos integrada de Visual Studio.
+- Se identificaron las entidades principales del sistema: `Dueno`, `Mascota`, `Usuario`, `Consulta`, `Vacuna` y `RegistroVacuna`.
+- Se planificaron repositorios para separar el acceso a datos de los formularios, incluyendo `RepositorioDuenos`, `RepositorioMascotas`, `RepositorioUsuarios`, `RepositorioConsultas` y `RepositorioVacunas`.
+- **Resultado:** quedó definida la estructura funcional básica de datos y acceso a SQL Server.
+
+## 26 de noviembre de 2026 — Conexión con SQL Server y ejecución
+
+- Se revisó el arranque de la aplicación desde `Program.cs`, que inicializa el usuario del sistema y abre el formulario de inicio de sesión.
+- Se investigó un error de conexión a SQL Server (error 40/2).
+- Se identificó que el servicio de SQL Server estaba detenido.
+- Se inició el servicio `SQL Server (MSSQLSERVER)` y se volvió a probar la aplicación.
+- **Resultado:** la aplicación pudo ejecutarse después de iniciar el servicio de SQL Server.
+
+## 27 de noviembre al 3 de diciembre de 2026 — Continuación del desarrollo
+
+- Se continuó trabajando en la organización de clases, formularios y repositorios de la aplicación veterinaria.
+- Se avanzó en los módulos de gestión que forman parte del sistema: dueños, mascotas, consultas, vacunas, usuarios y reportes.
+- Se trabajó en la separación de responsabilidades entre la interfaz gráfica, los modelos y el acceso a datos.
+- **Resultado:** se consolidó la estructura general de MundoAnimal.
+
+> Esta entrada resume el período de trabajo; no atribuye una tarea específica a cada día porque no se recuperó un registro diario exacto para esas fechas.
+
+## 11 de diciembre de 2026 — Revisión de errores y preparación de la entrega
+
+- Se revisó la organización del proyecto en las carpetas `Modelos`, `Servicios` y `Utilidades`.
+- Se examinó la lista de errores de compilación en Visual Studio.
+- Se identificó una definición duplicada de `EntidadVeterinariaAttribute` en `ResumenConsulta.cs` y `EntidadVeterinariaAttribute.cs`, que provocaba errores de ambigüedad y miembros duplicados.
+- Se indicó conservar una sola definición del atributo y recompilar la solución.
+- Se preparó la documentación del proyecto final con portada, descripción del problema, reglas de negocio, ubicación de requisitos, guía de uso, dificultades y aprendizajes.
+- Se incorporó el enlace al repositorio de GitHub en la documentación.
+- Se señaló que la entrega todavía necesita capturas reales del sistema en ejecución, incluida una captura de un error controlado.
+- **Resultado:** se identificaron correcciones técnicas pendientes y se preparó un borrador de la documentación final.
+
+## Dificultades encontradas
+
+- Configurar correctamente la conexión con SQL Server.
+- Organizar las clases y los repositorios sin crear carpetas innecesarias.
+- Corregir errores de compilación causados por definiciones duplicadas.
+- Documentar los requisitos y reunir capturas reales que demuestren el funcionamiento del sistema.
+
+## Aprendizajes
+
+- Separar los modelos, servicios y utilidades ayuda a mantener el proyecto organizado.
+- El servicio de SQL Server debe estar activo para que la aplicación pueda conectarse.
+- Los errores de compilación deben resolverse antes de preparar la versión final.
+- La documentación debe indicar archivos y métodos concretos y estar respaldada por pruebas y capturas reales.
+

@@ -1,5 +1,7 @@
 <Solution>
   <Folder Name="/ISW123-PF-2024-2074/">
+    <File Path="BITACORA.txt" />
+    <File Path="REGLAS DE NEGOCIO.txt" />
     <Project Path="MundoAnimal.csproj" />
   </Folder>
 </Solution>
