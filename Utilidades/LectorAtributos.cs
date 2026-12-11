@@ -1,9 +1,8 @@
-﻿
-using MundoAnimal.Estructura;
+﻿using MundoAnimal.Estructura;
 using System;
 using System.Reflection;
 
-namespace MundoAnimal.Models
+namespace MundoAnimal.Utilidades
 {
     public static class LectorAtributos
     {

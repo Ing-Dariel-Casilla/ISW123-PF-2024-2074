@@ -1,7 +1,6 @@
-﻿
-using System;
+﻿using System;
 
-namespace MundoAnimal.Estructura
+namespace MundoAnimal.Utilidades
 {
     public class DatoVeterinarioException : Exception
     {

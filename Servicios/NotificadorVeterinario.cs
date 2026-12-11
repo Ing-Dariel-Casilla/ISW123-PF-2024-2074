@@ -1,8 +1,7 @@
-﻿
-using MundoAnimal.Utilidades;
+﻿using MundoAnimal.Utilidades;
 using System;
 
-namespace MundoAnimal.Models
+namespace MundoAnimal.Servicios
 {
     public class NotificadorVeterinario
     {
