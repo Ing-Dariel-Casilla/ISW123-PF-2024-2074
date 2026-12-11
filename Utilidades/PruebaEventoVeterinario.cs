@@ -1,8 +1,9 @@
 ﻿
 using System;
 using MundoAnimal.Models;
+using MundoAnimal.Servicios;
 
-namespace MundoAnimal
+namespace MundoAnimal.Utilidades
 {
     public static class PruebaEventoVeterinario
     {

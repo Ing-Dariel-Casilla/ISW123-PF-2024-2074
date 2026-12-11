@@ -3,7 +3,7 @@ using System;
 using MundoAnimal.Estructura;
 using MundoAnimal.Models;
 
-namespace MundoAnimal
+namespace MundoAnimal.Utilidades
 {
     public static class PruebaExcepciones
     {

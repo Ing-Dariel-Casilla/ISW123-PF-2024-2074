@@ -1,8 +1,8 @@
 ﻿using System.Drawing.Printing;
-using MundoAnimal.Data;
 using MundoAnimal.Models;
 using MundoAnimal.Services;
-using MundoAnimal.UI;
+using MundoAnimal.Servicios;
+using MundoAnimal.Utilidades;
 
 namespace MundoAnimal.Forms
 {

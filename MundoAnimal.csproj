@@ -10,7 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Estructura\EntidadVeterinariaAttribute.cs" />
+    <Compile Remove="Modelos\EntidadVeterinariaAttribute.cs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -75,7 +75,7 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="Estructura\EntidadVeterinariaAttribute.cs" />
+    <None Include="Utilidades\EntidadVeterinariaAttribute.cs" />
   </ItemGroup>
 
 </Project>

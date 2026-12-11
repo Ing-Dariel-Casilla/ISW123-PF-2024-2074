@@ -1,8 +1,7 @@
-﻿
-using System;
+﻿using System;
 using System.Threading.Tasks;
 
-namespace MundoAnimal
+namespace MundoAnimal.Utilidades
 {
     public class ProcesoAsincrono
     {

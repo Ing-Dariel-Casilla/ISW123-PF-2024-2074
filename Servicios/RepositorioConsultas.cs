@@ -1,11 +1,10 @@
 ﻿
 using Microsoft.Data.SqlClient;
-using MundoAnimal.ConexionSQL;
 using MundoAnimal.Models;
 using System;
 using System.Collections.Generic;
 
-namespace MundoAnimal.Data
+namespace MundoAnimal.Servicios
 {
     public static class RepositorioConsultas
     {

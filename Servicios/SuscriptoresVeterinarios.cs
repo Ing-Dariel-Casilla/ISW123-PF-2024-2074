@@ -1,8 +1,9 @@
-﻿
+﻿using MundoAnimal.Models;
+using MundoAnimal.Utilidades;
 using System;
 using System.Diagnostics;
 
-namespace MundoAnimal.Models
+namespace MundoAnimal.Servicios
 {
     public class SuscriptoresVeterinarios
     {

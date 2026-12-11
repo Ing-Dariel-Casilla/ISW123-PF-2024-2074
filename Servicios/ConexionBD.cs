@@ -1,7 +1,7 @@
 ﻿
 using Microsoft.Data.SqlClient;
 
-namespace MundoAnimal.ConexionSQL
+namespace MundoAnimal.Servicios
 {
     public static class ConexionBD
     {

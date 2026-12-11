@@ -1,4 +1,4 @@
-﻿namespace MundoAnimal.Data
+﻿namespace MundoAnimal.Servicios
 {
     public static class Buscador
     {

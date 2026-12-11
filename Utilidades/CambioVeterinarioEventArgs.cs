@@ -1,7 +1,6 @@
-﻿
-using System;
+﻿using System;
 
-namespace MundoAnimal.Models
+namespace MundoAnimal.Utilidades
 {
     public class CambioVeterinarioEventArgs : EventArgs
     {

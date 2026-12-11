@@ -1,4 +1,4 @@
-﻿namespace MundoAnimal.UI
+﻿namespace MundoAnimal.Utilidades
 {
     // Cuadros de mensaje que se usan en todos los formularios
     public static class Mensajes
