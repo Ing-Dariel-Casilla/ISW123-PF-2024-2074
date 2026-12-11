@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="MundoAnimal.csproj" />
+  <Folder Name="/ISW123-PF-2024-2074/">
+    <Project Path="MundoAnimal.csproj" />
+  </Folder>
 </Solution>
