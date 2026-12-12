@@ -17,518 +17,582 @@
 
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            this.lblTitulo = new System.Windows.Forms.Label();
-            this.lblSubtitulo = new System.Windows.Forms.Label();
-            this.btnVolver = new System.Windows.Forms.Button();
-            this.pnlDatos = new System.Windows.Forms.Panel();
-            this.pnlDatosInterior = new System.Windows.Forms.Panel();
-            this.lblId = new System.Windows.Forms.Label();
-            this.txtId = new System.Windows.Forms.TextBox();
-            this.lblMascota = new System.Windows.Forms.Label();
-            this.cmbMascota = new System.Windows.Forms.ComboBox();
-            this.lblMotivo = new System.Windows.Forms.Label();
-            this.txtMotivo = new System.Windows.Forms.TextBox();
-            this.lblDiagnostico = new System.Windows.Forms.Label();
-            this.txtDiagnostico = new System.Windows.Forms.TextBox();
-            this.lblFecha = new System.Windows.Forms.Label();
-            this.dtpFecha = new System.Windows.Forms.DateTimePicker();
-            this.lblVeterinario = new System.Windows.Forms.Label();
-            this.cmbVeterinario = new System.Windows.Forms.ComboBox();
-            this.lblTratamiento = new System.Windows.Forms.Label();
-            this.txtTratamiento = new System.Windows.Forms.TextBox();
-            this.btnNuevo = new System.Windows.Forms.Button();
-            this.btnGuardar = new System.Windows.Forms.Button();
-            this.btnEditar = new System.Windows.Forms.Button();
-            this.btnEliminar = new System.Windows.Forms.Button();
-            this.btnLimpiar = new System.Windows.Forms.Button();
-            this.lblTituloDatos = new System.Windows.Forms.Label();
-            this.pnlLista = new System.Windows.Forms.Panel();
-            this.pnlListaInterior = new System.Windows.Forms.Panel();
-            this.lblBuscar = new System.Windows.Forms.Label();
-            this.txtBuscar = new System.Windows.Forms.TextBox();
-            this.dgvLista = new System.Windows.Forms.DataGridView();
-            this.lblTituloLista = new System.Windows.Forms.Label();
-            this.colListaID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colListaFecha = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colListaMascota = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colListaMotivo = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colListaVeterinario = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvLista)).BeginInit();
-            this.pnlDatos.SuspendLayout();
-            this.pnlDatosInterior.SuspendLayout();
-            this.pnlLista.SuspendLayout();
-            this.pnlListaInterior.SuspendLayout();
-            this.SuspendLayout();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            lblTitulo = new Label();
+            lblSubtitulo = new Label();
+            btnVolver = new Button();
+            pnlDatos = new Panel();
+            pnlDatosInterior = new Panel();
+            lblId = new Label();
+            txtId = new TextBox();
+            lblMascota = new Label();
+            cmbMascota = new ComboBox();
+            lblMotivo = new Label();
+            txtMotivo = new TextBox();
+            lblDiagnostico = new Label();
+            txtDiagnostico = new TextBox();
+            lblFecha = new Label();
+            dtpFecha = new DateTimePicker();
+            lblVeterinario = new Label();
+            cmbVeterinario = new ComboBox();
+            lblTratamiento = new Label();
+            txtTratamiento = new TextBox();
+            btnNuevo = new Button();
+            btnGuardar = new Button();
+            btnEditar = new Button();
+            btnEliminar = new Button();
+            btnLimpiar = new Button();
+            lblTituloDatos = new Label();
+            pnlLista = new Panel();
+            pnlListaInterior = new Panel();
+            lblBuscar = new Label();
+            txtBuscar = new TextBox();
+            dgvLista = new DataGridView();
+            colListaID = new DataGridViewTextBoxColumn();
+            colListaFecha = new DataGridViewTextBoxColumn();
+            colListaMascota = new DataGridViewTextBoxColumn();
+            colListaMotivo = new DataGridViewTextBoxColumn();
+            colListaVeterinario = new DataGridViewTextBoxColumn();
+            lblTituloLista = new Label();
+            pnlDatos.SuspendLayout();
+            pnlDatosInterior.SuspendLayout();
+            pnlLista.SuspendLayout();
+            pnlListaInterior.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvLista).BeginInit();
+            SuspendLayout();
             // 
             // lblTitulo
             // 
-            this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.AutoSize = true;
-            this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 26F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblTitulo.ForeColor = System.Drawing.Color.FromArgb(0, 77, 43);
-            this.lblTitulo.Location = new System.Drawing.Point(24, 10);
-            this.lblTitulo.Text = "Consultas";
-            this.lblTitulo.TabIndex = 0;
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI", 26F, FontStyle.Bold);
+            lblTitulo.ForeColor = Color.FromArgb(0, 77, 43);
+            lblTitulo.Location = new Point(34, 17);
+            lblTitulo.Margin = new Padding(4, 0, 4, 0);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(265, 70);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "Consultas";
             // 
             // lblSubtitulo
             // 
-            this.lblSubtitulo.Name = "lblSubtitulo";
-            this.lblSubtitulo.AutoSize = true;
-            this.lblSubtitulo.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblSubtitulo.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblSubtitulo.Location = new System.Drawing.Point(26, 62);
-            this.lblSubtitulo.Text = "Registro y control de las consultas veterinarias";
-            this.lblSubtitulo.TabIndex = 1;
-            // 
-            // pnlDatos
-            // 
-            this.pnlDatos.Name = "pnlDatos";
-            this.pnlDatos.BackColor = System.Drawing.Color.FromArgb(0, 140, 69);
-            this.pnlDatos.Location = new System.Drawing.Point(24, 100);
-            this.pnlDatos.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            this.pnlDatos.Padding = new System.Windows.Forms.Padding(1, 1, 1, 1);
-            this.pnlDatos.Size = new System.Drawing.Size(1002, 336);
-            this.pnlDatos.Controls.Add(this.pnlDatosInterior);
-            this.pnlDatos.TabIndex = 2;
-            // 
-            // pnlDatosInterior
-            // 
-            this.pnlDatosInterior.Name = "pnlDatosInterior";
-            this.pnlDatosInterior.BackColor = System.Drawing.Color.White;
-            this.pnlDatosInterior.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlDatosInterior.Size = new System.Drawing.Size(1000, 334);
-            this.pnlDatosInterior.Controls.Add(this.lblId);
-            this.pnlDatosInterior.Controls.Add(this.txtId);
-            this.pnlDatosInterior.Controls.Add(this.lblMascota);
-            this.pnlDatosInterior.Controls.Add(this.cmbMascota);
-            this.pnlDatosInterior.Controls.Add(this.lblMotivo);
-            this.pnlDatosInterior.Controls.Add(this.txtMotivo);
-            this.pnlDatosInterior.Controls.Add(this.lblDiagnostico);
-            this.pnlDatosInterior.Controls.Add(this.txtDiagnostico);
-            this.pnlDatosInterior.Controls.Add(this.lblFecha);
-            this.pnlDatosInterior.Controls.Add(this.dtpFecha);
-            this.pnlDatosInterior.Controls.Add(this.lblVeterinario);
-            this.pnlDatosInterior.Controls.Add(this.cmbVeterinario);
-            this.pnlDatosInterior.Controls.Add(this.lblTratamiento);
-            this.pnlDatosInterior.Controls.Add(this.txtTratamiento);
-            this.pnlDatosInterior.Controls.Add(this.btnNuevo);
-            this.pnlDatosInterior.Controls.Add(this.btnGuardar);
-            this.pnlDatosInterior.Controls.Add(this.btnEditar);
-            this.pnlDatosInterior.Controls.Add(this.btnEliminar);
-            this.pnlDatosInterior.Controls.Add(this.btnLimpiar);
-            this.pnlDatosInterior.Controls.Add(this.lblTituloDatos);
-            this.pnlDatosInterior.TabIndex = 0;
-            // 
-            // lblId
-            // 
-            this.lblId.Name = "lblId";
-            this.lblId.AutoSize = true;
-            this.lblId.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblId.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblId.Location = new System.Drawing.Point(20, 54);
-            this.lblId.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.lblId.Text = "ID:";
-            this.lblId.TabIndex = 0;
-            // 
-            // txtId
-            // 
-            this.txtId.Name = "txtId";
-            this.txtId.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.txtId.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtId.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtId.Location = new System.Drawing.Point(140, 50);
-            this.txtId.Size = new System.Drawing.Size(120, 27);
-            this.txtId.ReadOnly = true;
-            this.txtId.BackColor = System.Drawing.Color.FromArgb(217, 224, 228);
-            this.txtId.TabStop = false;
-            this.txtId.TabIndex = 1;
-            // 
-            // lblMascota
-            // 
-            this.lblMascota.Name = "lblMascota";
-            this.lblMascota.AutoSize = true;
-            this.lblMascota.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblMascota.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblMascota.Location = new System.Drawing.Point(20, 100);
-            this.lblMascota.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.lblMascota.Text = "Mascota:";
-            this.lblMascota.TabIndex = 2;
-            // 
-            // cmbMascota
-            // 
-            this.cmbMascota.Name = "cmbMascota";
-            this.cmbMascota.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.cmbMascota.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbMascota.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.cmbMascota.FormattingEnabled = true;
-            this.cmbMascota.Location = new System.Drawing.Point(140, 96);
-            this.cmbMascota.Size = new System.Drawing.Size(340, 29);
-            this.cmbMascota.TabIndex = 3;
-            // 
-            // lblMotivo
-            // 
-            this.lblMotivo.Name = "lblMotivo";
-            this.lblMotivo.AutoSize = true;
-            this.lblMotivo.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblMotivo.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblMotivo.Location = new System.Drawing.Point(20, 146);
-            this.lblMotivo.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.lblMotivo.Text = "Motivo:";
-            this.lblMotivo.TabIndex = 4;
-            // 
-            // txtMotivo
-            // 
-            this.txtMotivo.Name = "txtMotivo";
-            this.txtMotivo.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.txtMotivo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtMotivo.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtMotivo.Location = new System.Drawing.Point(140, 142);
-            this.txtMotivo.Size = new System.Drawing.Size(340, 27);
-            this.txtMotivo.TabIndex = 5;
-            // 
-            // lblDiagnostico
-            // 
-            this.lblDiagnostico.Name = "lblDiagnostico";
-            this.lblDiagnostico.AutoSize = true;
-            this.lblDiagnostico.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblDiagnostico.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblDiagnostico.Location = new System.Drawing.Point(20, 192);
-            this.lblDiagnostico.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.lblDiagnostico.Text = "Diagnóstico:";
-            this.lblDiagnostico.TabIndex = 6;
-            // 
-            // txtDiagnostico
-            // 
-            this.txtDiagnostico.Name = "txtDiagnostico";
-            this.txtDiagnostico.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.txtDiagnostico.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDiagnostico.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtDiagnostico.Location = new System.Drawing.Point(140, 188);
-            this.txtDiagnostico.Multiline = true;
-            this.txtDiagnostico.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtDiagnostico.Size = new System.Drawing.Size(340, 73);
-            this.txtDiagnostico.TabIndex = 7;
-            // 
-            // lblFecha
-            // 
-            this.lblFecha.Name = "lblFecha";
-            this.lblFecha.AutoSize = true;
-            this.lblFecha.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblFecha.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblFecha.Location = new System.Drawing.Point(510, 54);
-            this.lblFecha.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.lblFecha.Text = "Fecha:";
-            this.lblFecha.TabIndex = 8;
-            // 
-            // dtpFecha
-            // 
-            this.dtpFecha.Name = "dtpFecha";
-            this.dtpFecha.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.dtpFecha.CustomFormat = "dd/MM/yyyy";
-            this.dtpFecha.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.dtpFecha.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpFecha.Location = new System.Drawing.Point(640, 50);
-            this.dtpFecha.Size = new System.Drawing.Size(340, 27);
-            this.dtpFecha.TabIndex = 9;
-            // 
-            // lblVeterinario
-            // 
-            this.lblVeterinario.Name = "lblVeterinario";
-            this.lblVeterinario.AutoSize = true;
-            this.lblVeterinario.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblVeterinario.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblVeterinario.Location = new System.Drawing.Point(510, 100);
-            this.lblVeterinario.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.lblVeterinario.Text = "Veterinario:";
-            this.lblVeterinario.TabIndex = 10;
-            // 
-            // cmbVeterinario
-            // 
-            this.cmbVeterinario.Name = "cmbVeterinario";
-            this.cmbVeterinario.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.cmbVeterinario.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbVeterinario.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.cmbVeterinario.FormattingEnabled = true;
-            this.cmbVeterinario.Location = new System.Drawing.Point(640, 96);
-            this.cmbVeterinario.Size = new System.Drawing.Size(340, 29);
-            this.cmbVeterinario.TabIndex = 11;
-            // 
-            // lblTratamiento
-            // 
-            this.lblTratamiento.Name = "lblTratamiento";
-            this.lblTratamiento.AutoSize = true;
-            this.lblTratamiento.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblTratamiento.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblTratamiento.Location = new System.Drawing.Point(510, 146);
-            this.lblTratamiento.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.lblTratamiento.Text = "Tratamiento:";
-            this.lblTratamiento.TabIndex = 12;
-            // 
-            // txtTratamiento
-            // 
-            this.txtTratamiento.Name = "txtTratamiento";
-            this.txtTratamiento.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.txtTratamiento.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtTratamiento.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtTratamiento.Location = new System.Drawing.Point(640, 142);
-            this.txtTratamiento.Multiline = true;
-            this.txtTratamiento.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtTratamiento.Size = new System.Drawing.Size(340, 119);
-            this.txtTratamiento.TabIndex = 13;
-            // 
-            // btnNuevo
-            // 
-            this.btnNuevo.Name = "btnNuevo";
-            this.btnNuevo.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
-            this.btnNuevo.BackColor = System.Drawing.Color.FromArgb(0, 77, 43);
-            this.btnNuevo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNuevo.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnNuevo.ForeColor = System.Drawing.Color.White;
-            this.btnNuevo.Location = new System.Drawing.Point(416, 280);
-            this.btnNuevo.Size = new System.Drawing.Size(110, 40);
-            this.btnNuevo.Text = "Nuevo";
-            this.btnNuevo.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnNuevo.UseVisualStyleBackColor = false;
-            this.btnNuevo.FlatAppearance.BorderSize = 0;
-            this.btnNuevo.Click += new System.EventHandler(this.btnNuevo_Click);
-            this.btnNuevo.TabIndex = 14;
-            // 
-            // btnGuardar
-            // 
-            this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
-            this.btnGuardar.BackColor = System.Drawing.Color.FromArgb(0, 140, 69);
-            this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnGuardar.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnGuardar.ForeColor = System.Drawing.Color.White;
-            this.btnGuardar.Location = new System.Drawing.Point(532, 280);
-            this.btnGuardar.Size = new System.Drawing.Size(110, 40);
-            this.btnGuardar.Text = "Guardar";
-            this.btnGuardar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnGuardar.UseVisualStyleBackColor = false;
-            this.btnGuardar.FlatAppearance.BorderSize = 0;
-            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
-            this.btnGuardar.TabIndex = 15;
-            // 
-            // btnEditar
-            // 
-            this.btnEditar.Name = "btnEditar";
-            this.btnEditar.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
-            this.btnEditar.BackColor = System.Drawing.Color.FromArgb(0, 140, 69);
-            this.btnEditar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEditar.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnEditar.ForeColor = System.Drawing.Color.White;
-            this.btnEditar.Location = new System.Drawing.Point(648, 280);
-            this.btnEditar.Size = new System.Drawing.Size(110, 40);
-            this.btnEditar.Text = "Editar";
-            this.btnEditar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEditar.UseVisualStyleBackColor = false;
-            this.btnEditar.FlatAppearance.BorderSize = 0;
-            this.btnEditar.Click += new System.EventHandler(this.btnEditar_Click);
-            this.btnEditar.TabIndex = 16;
-            // 
-            // btnEliminar
-            // 
-            this.btnEliminar.Name = "btnEliminar";
-            this.btnEliminar.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
-            this.btnEliminar.BackColor = System.Drawing.Color.FromArgb(0, 140, 69);
-            this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEliminar.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnEliminar.ForeColor = System.Drawing.Color.White;
-            this.btnEliminar.Location = new System.Drawing.Point(764, 280);
-            this.btnEliminar.Size = new System.Drawing.Size(110, 40);
-            this.btnEliminar.Text = "Eliminar";
-            this.btnEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEliminar.UseVisualStyleBackColor = false;
-            this.btnEliminar.FlatAppearance.BorderSize = 0;
-            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
-            this.btnEliminar.TabIndex = 17;
-            // 
-            // btnLimpiar
-            // 
-            this.btnLimpiar.Name = "btnLimpiar";
-            this.btnLimpiar.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
-            this.btnLimpiar.BackColor = System.Drawing.Color.FromArgb(0, 140, 69);
-            this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpiar.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnLimpiar.ForeColor = System.Drawing.Color.White;
-            this.btnLimpiar.Location = new System.Drawing.Point(880, 280);
-            this.btnLimpiar.Size = new System.Drawing.Size(110, 40);
-            this.btnLimpiar.Text = "Limpiar";
-            this.btnLimpiar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnLimpiar.UseVisualStyleBackColor = false;
-            this.btnLimpiar.FlatAppearance.BorderSize = 0;
-            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
-            this.btnLimpiar.TabIndex = 18;
-            // 
-            // lblTituloDatos
-            // 
-            this.lblTituloDatos.Name = "lblTituloDatos";
-            this.lblTituloDatos.AutoSize = false;
-            this.lblTituloDatos.BackColor = System.Drawing.Color.FromArgb(201, 242, 211);
-            this.lblTituloDatos.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblTituloDatos.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblTituloDatos.ForeColor = System.Drawing.Color.FromArgb(0, 77, 43);
-            this.lblTituloDatos.Padding = new System.Windows.Forms.Padding(12, 0, 0, 0);
-            this.lblTituloDatos.Size = new System.Drawing.Size(1000, 38);
-            this.lblTituloDatos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTituloDatos.Text = "Datos de la Consulta";
-            this.lblTituloDatos.TabIndex = 19;
-            // 
-            // pnlLista
-            // 
-            this.pnlLista.Name = "pnlLista";
-            this.pnlLista.BackColor = System.Drawing.Color.FromArgb(0, 140, 69);
-            this.pnlLista.Location = new System.Drawing.Point(24, 452);
-            this.pnlLista.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            this.pnlLista.Padding = new System.Windows.Forms.Padding(1, 1, 1, 1);
-            this.pnlLista.Size = new System.Drawing.Size(1002, 268);
-            this.pnlLista.Controls.Add(this.pnlListaInterior);
-            this.pnlLista.TabIndex = 3;
-            // 
-            // pnlListaInterior
-            // 
-            this.pnlListaInterior.Name = "pnlListaInterior";
-            this.pnlListaInterior.BackColor = System.Drawing.Color.White;
-            this.pnlListaInterior.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlListaInterior.Size = new System.Drawing.Size(1000, 266);
-            this.pnlListaInterior.Controls.Add(this.lblBuscar);
-            this.pnlListaInterior.Controls.Add(this.txtBuscar);
-            this.pnlListaInterior.Controls.Add(this.dgvLista);
-            this.pnlListaInterior.Controls.Add(this.lblTituloLista);
-            this.pnlListaInterior.TabIndex = 0;
-            // 
-            // lblBuscar
-            // 
-            this.lblBuscar.Name = "lblBuscar";
-            this.lblBuscar.AutoSize = true;
-            this.lblBuscar.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.lblBuscar.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            this.lblBuscar.Location = new System.Drawing.Point(12, 53);
-            this.lblBuscar.Text = "Buscar:";
-            this.lblBuscar.TabIndex = 0;
-            // 
-            // txtBuscar
-            // 
-            this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left;
-            this.txtBuscar.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtBuscar.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtBuscar.Location = new System.Drawing.Point(80, 50);
-            this.txtBuscar.PlaceholderText = "Buscar por mascota, motivo o veterinario...";
-            this.txtBuscar.Size = new System.Drawing.Size(480, 27);
-            this.txtBuscar.TextChanged += new System.EventHandler(this.txtBuscar_TextChanged);
-            this.txtBuscar.TabIndex = 1;
-            // 
-            // dgvLista
-            // 
-            this.dgvLista.Name = "dgvLista";
-            this.dgvLista.AllowUserToAddRows = false;
-            this.dgvLista.AllowUserToDeleteRows = false;
-            this.dgvLista.AllowUserToResizeRows = false;
-            this.dgvLista.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            this.dgvLista.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvLista.BackgroundColor = System.Drawing.Color.White;
-            this.dgvLista.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.dgvLista.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
-            this.dgvLista.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
-            this.dgvLista.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            this.dgvLista.ColumnHeadersHeight = 38;
-            this.dgvLista.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            this.dgvLista.DefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvLista.EnableHeadersVisualStyles = false;
-            this.dgvLista.GridColor = System.Drawing.Color.FromArgb(217, 224, 228);
-            this.dgvLista.Location = new System.Drawing.Point(10, 88);
-            this.dgvLista.MultiSelect = false;
-            this.dgvLista.ReadOnly = true;
-            this.dgvLista.RowHeadersVisible = false;
-            this.dgvLista.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvLista.Size = new System.Drawing.Size(980, 168);
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(201, 242, 211);
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            dataGridViewCellStyle1.Padding = new System.Windows.Forms.Padding(6, 0, 0, 0);
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(201, 242, 211);
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            dataGridViewCellStyle2.Padding = new System.Windows.Forms.Padding(6, 0, 0, 0);
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(201, 242, 211);
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(20, 37, 28);
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvLista.RowTemplate.Height = 34;
-            this.dgvLista.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { this.colListaID, this.colListaFecha, this.colListaMascota, this.colListaMotivo, this.colListaVeterinario });
-            this.colListaID.HeaderText = "ID";
-            this.colListaID.Name = "colListaID";
-            this.colListaFecha.HeaderText = "Fecha";
-            this.colListaFecha.Name = "colListaFecha";
-            this.colListaMascota.HeaderText = "Mascota";
-            this.colListaMascota.Name = "colListaMascota";
-            this.colListaMotivo.HeaderText = "Motivo";
-            this.colListaMotivo.Name = "colListaMotivo";
-            this.colListaVeterinario.HeaderText = "Veterinario";
-            this.colListaVeterinario.Name = "colListaVeterinario";
-            this.dgvLista.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvLista_CellClick);
-            this.dgvLista.TabIndex = 2;
-            // 
-            // lblTituloLista
-            // 
-            this.lblTituloLista.Name = "lblTituloLista";
-            this.lblTituloLista.AutoSize = false;
-            this.lblTituloLista.BackColor = System.Drawing.Color.FromArgb(0, 77, 43);
-            this.lblTituloLista.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblTituloLista.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblTituloLista.ForeColor = System.Drawing.Color.White;
-            this.lblTituloLista.Padding = new System.Windows.Forms.Padding(12, 0, 0, 0);
-            this.lblTituloLista.Size = new System.Drawing.Size(1000, 38);
-            this.lblTituloLista.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTituloLista.Text = "Lista de Consultas";
-            this.lblTituloLista.TabIndex = 3;
+            lblSubtitulo.AutoSize = true;
+            lblSubtitulo.Font = new Font("Segoe UI", 12F);
+            lblSubtitulo.ForeColor = Color.FromArgb(20, 37, 28);
+            lblSubtitulo.Location = new Point(37, 103);
+            lblSubtitulo.Margin = new Padding(4, 0, 4, 0);
+            lblSubtitulo.Name = "lblSubtitulo";
+            lblSubtitulo.Size = new Size(505, 32);
+            lblSubtitulo.TabIndex = 1;
+            lblSubtitulo.Text = "Registro y control de las consultas veterinarias";
             // 
             // btnVolver
             // 
-            this.btnVolver.Name = "btnVolver";
-            this.btnVolver.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            this.btnVolver.BackColor = System.Drawing.Color.FromArgb(0, 77, 43);
-            this.btnVolver.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnVolver.FlatAppearance.BorderSize = 0;
-            this.btnVolver.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnVolver.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.btnVolver.ForeColor = System.Drawing.Color.White;
-            this.btnVolver.Location = new System.Drawing.Point(856, 22);
-            this.btnVolver.Size = new System.Drawing.Size(170, 40);
-            this.btnVolver.Text = "Volver al Inicio";
-            this.btnVolver.UseVisualStyleBackColor = false;
-            this.btnVolver.Click += new System.EventHandler(this.btnVolver_Click);
-            this.btnVolver.TabIndex = 9;
+            btnVolver.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnVolver.BackColor = Color.FromArgb(0, 77, 43);
+            btnVolver.Cursor = Cursors.Hand;
+            btnVolver.FlatAppearance.BorderSize = 0;
+            btnVolver.FlatStyle = FlatStyle.Flat;
+            btnVolver.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnVolver.ForeColor = Color.White;
+            btnVolver.Location = new Point(1223, 37);
+            btnVolver.Margin = new Padding(4, 5, 4, 5);
+            btnVolver.Name = "btnVolver";
+            btnVolver.Size = new Size(243, 67);
+            btnVolver.TabIndex = 9;
+            btnVolver.Text = "Volver al Inicio";
+            btnVolver.UseVisualStyleBackColor = false;
+            btnVolver.Click += btnVolver_Click;
             // 
-            // this
+            // pnlDatos
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1050, 740);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Text = "Consultas";
-            this.Name = "frmConsultas";
-            this.Controls.Add(this.lblTitulo);
-            this.Controls.Add(this.lblSubtitulo);
-            this.Controls.Add(this.btnVolver);
-            this.Controls.Add(this.pnlDatos);
-            this.Controls.Add(this.pnlLista);
-            this.Load += new System.EventHandler(this.frmConsultas_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvLista)).EndInit();
-            this.pnlDatos.ResumeLayout(false);
-            this.pnlDatosInterior.ResumeLayout(false);
-            this.pnlLista.ResumeLayout(false);
-            this.pnlListaInterior.ResumeLayout(false);
-            this.ResumeLayout(false);
+            pnlDatos.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            pnlDatos.BackColor = Color.FromArgb(0, 140, 69);
+            pnlDatos.Controls.Add(pnlDatosInterior);
+            pnlDatos.Location = new Point(34, 167);
+            pnlDatos.Margin = new Padding(4, 5, 4, 5);
+            pnlDatos.Name = "pnlDatos";
+            pnlDatos.Padding = new Padding(1, 2, 1, 2);
+            pnlDatos.Size = new Size(1431, 560);
+            pnlDatos.TabIndex = 2;
+            // 
+            // pnlDatosInterior
+            // 
+            pnlDatosInterior.BackColor = Color.White;
+            pnlDatosInterior.Controls.Add(lblId);
+            pnlDatosInterior.Controls.Add(txtId);
+            pnlDatosInterior.Controls.Add(lblMascota);
+            pnlDatosInterior.Controls.Add(cmbMascota);
+            pnlDatosInterior.Controls.Add(lblMotivo);
+            pnlDatosInterior.Controls.Add(txtMotivo);
+            pnlDatosInterior.Controls.Add(lblDiagnostico);
+            pnlDatosInterior.Controls.Add(txtDiagnostico);
+            pnlDatosInterior.Controls.Add(lblFecha);
+            pnlDatosInterior.Controls.Add(dtpFecha);
+            pnlDatosInterior.Controls.Add(lblVeterinario);
+            pnlDatosInterior.Controls.Add(cmbVeterinario);
+            pnlDatosInterior.Controls.Add(lblTratamiento);
+            pnlDatosInterior.Controls.Add(txtTratamiento);
+            pnlDatosInterior.Controls.Add(btnNuevo);
+            pnlDatosInterior.Controls.Add(btnGuardar);
+            pnlDatosInterior.Controls.Add(btnEditar);
+            pnlDatosInterior.Controls.Add(btnEliminar);
+            pnlDatosInterior.Controls.Add(btnLimpiar);
+            pnlDatosInterior.Controls.Add(lblTituloDatos);
+            pnlDatosInterior.Dock = DockStyle.Fill;
+            pnlDatosInterior.Location = new Point(1, 2);
+            pnlDatosInterior.Margin = new Padding(4, 5, 4, 5);
+            pnlDatosInterior.Name = "pnlDatosInterior";
+            pnlDatosInterior.Size = new Size(1429, 556);
+            pnlDatosInterior.TabIndex = 0;
+            // 
+            // lblId
+            // 
+            lblId.AutoSize = true;
+            lblId.Font = new Font("Segoe UI", 10.5F);
+            lblId.ForeColor = Color.FromArgb(20, 37, 28);
+            lblId.Location = new Point(29, 90);
+            lblId.Margin = new Padding(4, 0, 4, 0);
+            lblId.Name = "lblId";
+            lblId.Size = new Size(39, 30);
+            lblId.TabIndex = 0;
+            lblId.Text = "ID:";
+            // 
+            // txtId
+            // 
+            txtId.BackColor = Color.FromArgb(217, 224, 228);
+            txtId.BorderStyle = BorderStyle.FixedSingle;
+            txtId.Font = new Font("Segoe UI", 10.5F);
+            txtId.Location = new Point(200, 83);
+            txtId.Margin = new Padding(4, 5, 4, 5);
+            txtId.Name = "txtId";
+            txtId.ReadOnly = true;
+            txtId.Size = new Size(171, 35);
+            txtId.TabIndex = 1;
+            txtId.TabStop = false;
+            // 
+            // lblMascota
+            // 
+            lblMascota.AutoSize = true;
+            lblMascota.Font = new Font("Segoe UI", 10.5F);
+            lblMascota.ForeColor = Color.FromArgb(20, 37, 28);
+            lblMascota.Location = new Point(29, 167);
+            lblMascota.Margin = new Padding(4, 0, 4, 0);
+            lblMascota.Name = "lblMascota";
+            lblMascota.Size = new Size(97, 30);
+            lblMascota.TabIndex = 2;
+            lblMascota.Text = "Mascota:";
+            // 
+            // cmbMascota
+            // 
+            cmbMascota.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbMascota.Font = new Font("Segoe UI", 10.5F);
+            cmbMascota.FormattingEnabled = true;
+            cmbMascota.Location = new Point(200, 160);
+            cmbMascota.Margin = new Padding(4, 5, 4, 5);
+            cmbMascota.Name = "cmbMascota";
+            cmbMascota.Size = new Size(484, 38);
+            cmbMascota.TabIndex = 3;
+            // 
+            // lblMotivo
+            // 
+            lblMotivo.AutoSize = true;
+            lblMotivo.Font = new Font("Segoe UI", 10.5F);
+            lblMotivo.ForeColor = Color.FromArgb(20, 37, 28);
+            lblMotivo.Location = new Point(29, 243);
+            lblMotivo.Margin = new Padding(4, 0, 4, 0);
+            lblMotivo.Name = "lblMotivo";
+            lblMotivo.Size = new Size(83, 30);
+            lblMotivo.TabIndex = 4;
+            lblMotivo.Text = "Motivo:";
+            // 
+            // txtMotivo
+            // 
+            txtMotivo.BorderStyle = BorderStyle.FixedSingle;
+            txtMotivo.Font = new Font("Segoe UI", 10.5F);
+            txtMotivo.Location = new Point(200, 237);
+            txtMotivo.Margin = new Padding(4, 5, 4, 5);
+            txtMotivo.Name = "txtMotivo";
+            txtMotivo.Size = new Size(485, 35);
+            txtMotivo.TabIndex = 5;
+            // 
+            // lblDiagnostico
+            // 
+            lblDiagnostico.AutoSize = true;
+            lblDiagnostico.Font = new Font("Segoe UI", 10.5F);
+            lblDiagnostico.ForeColor = Color.FromArgb(20, 37, 28);
+            lblDiagnostico.Location = new Point(29, 320);
+            lblDiagnostico.Margin = new Padding(4, 0, 4, 0);
+            lblDiagnostico.Name = "lblDiagnostico";
+            lblDiagnostico.Size = new Size(128, 30);
+            lblDiagnostico.TabIndex = 6;
+            lblDiagnostico.Text = "Diagnóstico:";
+            // 
+            // txtDiagnostico
+            // 
+            txtDiagnostico.BorderStyle = BorderStyle.FixedSingle;
+            txtDiagnostico.Font = new Font("Segoe UI", 10.5F);
+            txtDiagnostico.Location = new Point(200, 313);
+            txtDiagnostico.Margin = new Padding(4, 5, 4, 5);
+            txtDiagnostico.Multiline = true;
+            txtDiagnostico.Name = "txtDiagnostico";
+            txtDiagnostico.ScrollBars = ScrollBars.Vertical;
+            txtDiagnostico.Size = new Size(485, 120);
+            txtDiagnostico.TabIndex = 7;
+            // 
+            // lblFecha
+            // 
+            lblFecha.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblFecha.AutoSize = true;
+            lblFecha.Font = new Font("Segoe UI", 10.5F);
+            lblFecha.ForeColor = Color.FromArgb(20, 37, 28);
+            lblFecha.Location = new Point(729, 90);
+            lblFecha.Margin = new Padding(4, 0, 4, 0);
+            lblFecha.Name = "lblFecha";
+            lblFecha.Size = new Size(72, 30);
+            lblFecha.TabIndex = 8;
+            lblFecha.Text = "Fecha:";
+            // 
+            // dtpFecha
+            // 
+            dtpFecha.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            dtpFecha.CustomFormat = "dd/MM/yyyy";
+            dtpFecha.Font = new Font("Segoe UI", 10.5F);
+            dtpFecha.Format = DateTimePickerFormat.Custom;
+            dtpFecha.Location = new Point(914, 83);
+            dtpFecha.Margin = new Padding(4, 5, 4, 5);
+            dtpFecha.Name = "dtpFecha";
+            dtpFecha.Size = new Size(484, 35);
+            dtpFecha.TabIndex = 9;
+            // 
+            // lblVeterinario
+            // 
+            lblVeterinario.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblVeterinario.AutoSize = true;
+            lblVeterinario.Font = new Font("Segoe UI", 10.5F);
+            lblVeterinario.ForeColor = Color.FromArgb(20, 37, 28);
+            lblVeterinario.Location = new Point(729, 167);
+            lblVeterinario.Margin = new Padding(4, 0, 4, 0);
+            lblVeterinario.Name = "lblVeterinario";
+            lblVeterinario.Size = new Size(118, 30);
+            lblVeterinario.TabIndex = 10;
+            lblVeterinario.Text = "Veterinario:";
+            // 
+            // cmbVeterinario
+            // 
+            cmbVeterinario.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            cmbVeterinario.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbVeterinario.Font = new Font("Segoe UI", 10.5F);
+            cmbVeterinario.FormattingEnabled = true;
+            cmbVeterinario.Location = new Point(914, 160);
+            cmbVeterinario.Margin = new Padding(4, 5, 4, 5);
+            cmbVeterinario.Name = "cmbVeterinario";
+            cmbVeterinario.Size = new Size(484, 38);
+            cmbVeterinario.TabIndex = 11;
+            // 
+            // lblTratamiento
+            // 
+            lblTratamiento.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblTratamiento.AutoSize = true;
+            lblTratamiento.Font = new Font("Segoe UI", 10.5F);
+            lblTratamiento.ForeColor = Color.FromArgb(20, 37, 28);
+            lblTratamiento.Location = new Point(729, 243);
+            lblTratamiento.Margin = new Padding(4, 0, 4, 0);
+            lblTratamiento.Name = "lblTratamiento";
+            lblTratamiento.Size = new Size(128, 30);
+            lblTratamiento.TabIndex = 12;
+            lblTratamiento.Text = "Tratamiento:";
+            // 
+            // txtTratamiento
+            // 
+            txtTratamiento.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            txtTratamiento.BorderStyle = BorderStyle.FixedSingle;
+            txtTratamiento.Font = new Font("Segoe UI", 10.5F);
+            txtTratamiento.Location = new Point(914, 237);
+            txtTratamiento.Margin = new Padding(4, 5, 4, 5);
+            txtTratamiento.Multiline = true;
+            txtTratamiento.Name = "txtTratamiento";
+            txtTratamiento.ScrollBars = ScrollBars.Vertical;
+            txtTratamiento.Size = new Size(485, 197);
+            txtTratamiento.TabIndex = 13;
+            // 
+            // btnNuevo
+            // 
+            btnNuevo.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnNuevo.BackColor = Color.FromArgb(0, 77, 43);
+            btnNuevo.Cursor = Cursors.Hand;
+            btnNuevo.FlatAppearance.BorderSize = 0;
+            btnNuevo.FlatStyle = FlatStyle.Flat;
+            btnNuevo.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnNuevo.ForeColor = Color.White;
+            btnNuevo.Location = new Point(582, 466);
+            btnNuevo.Margin = new Padding(4, 5, 4, 5);
+            btnNuevo.Name = "btnNuevo";
+            btnNuevo.Size = new Size(157, 67);
+            btnNuevo.TabIndex = 14;
+            btnNuevo.Text = "Nuevo";
+            btnNuevo.UseVisualStyleBackColor = false;
+            btnNuevo.Click += btnNuevo_Click;
+            // 
+            // btnGuardar
+            // 
+            btnGuardar.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnGuardar.BackColor = Color.FromArgb(0, 140, 69);
+            btnGuardar.Cursor = Cursors.Hand;
+            btnGuardar.FlatAppearance.BorderSize = 0;
+            btnGuardar.FlatStyle = FlatStyle.Flat;
+            btnGuardar.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnGuardar.ForeColor = Color.White;
+            btnGuardar.Location = new Point(747, 466);
+            btnGuardar.Margin = new Padding(4, 5, 4, 5);
+            btnGuardar.Name = "btnGuardar";
+            btnGuardar.Size = new Size(157, 67);
+            btnGuardar.TabIndex = 15;
+            btnGuardar.Text = "Guardar";
+            btnGuardar.UseVisualStyleBackColor = false;
+            btnGuardar.Click += btnGuardar_Click;
+            // 
+            // btnEditar
+            // 
+            btnEditar.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnEditar.BackColor = Color.FromArgb(0, 140, 69);
+            btnEditar.Cursor = Cursors.Hand;
+            btnEditar.FlatAppearance.BorderSize = 0;
+            btnEditar.FlatStyle = FlatStyle.Flat;
+            btnEditar.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnEditar.ForeColor = Color.White;
+            btnEditar.Location = new Point(914, 466);
+            btnEditar.Margin = new Padding(4, 5, 4, 5);
+            btnEditar.Name = "btnEditar";
+            btnEditar.Size = new Size(157, 67);
+            btnEditar.TabIndex = 16;
+            btnEditar.Text = "Editar";
+            btnEditar.UseVisualStyleBackColor = false;
+            btnEditar.Click += btnEditar_Click;
+            // 
+            // btnEliminar
+            // 
+            btnEliminar.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnEliminar.BackColor = Color.FromArgb(0, 140, 69);
+            btnEliminar.Cursor = Cursors.Hand;
+            btnEliminar.FlatAppearance.BorderSize = 0;
+            btnEliminar.FlatStyle = FlatStyle.Flat;
+            btnEliminar.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnEliminar.ForeColor = Color.White;
+            btnEliminar.Location = new Point(1091, 466);
+            btnEliminar.Margin = new Padding(4, 5, 4, 5);
+            btnEliminar.Name = "btnEliminar";
+            btnEliminar.Size = new Size(157, 67);
+            btnEliminar.TabIndex = 17;
+            btnEliminar.Text = "Eliminar";
+            btnEliminar.UseVisualStyleBackColor = false;
+            btnEliminar.Click += btnEliminar_Click;
+            // 
+            // btnLimpiar
+            // 
+            btnLimpiar.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnLimpiar.BackColor = Color.FromArgb(0, 140, 69);
+            btnLimpiar.Cursor = Cursors.Hand;
+            btnLimpiar.FlatAppearance.BorderSize = 0;
+            btnLimpiar.FlatStyle = FlatStyle.Flat;
+            btnLimpiar.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            btnLimpiar.ForeColor = Color.White;
+            btnLimpiar.Location = new Point(1257, 466);
+            btnLimpiar.Margin = new Padding(4, 5, 4, 5);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(157, 67);
+            btnLimpiar.TabIndex = 18;
+            btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = false;
+            btnLimpiar.Click += btnLimpiar_Click;
+            // 
+            // lblTituloDatos
+            // 
+            lblTituloDatos.BackColor = Color.FromArgb(201, 242, 211);
+            lblTituloDatos.Dock = DockStyle.Top;
+            lblTituloDatos.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
+            lblTituloDatos.ForeColor = Color.FromArgb(0, 77, 43);
+            lblTituloDatos.Location = new Point(0, 0);
+            lblTituloDatos.Margin = new Padding(4, 0, 4, 0);
+            lblTituloDatos.Name = "lblTituloDatos";
+            lblTituloDatos.Padding = new Padding(17, 0, 0, 0);
+            lblTituloDatos.Size = new Size(1429, 63);
+            lblTituloDatos.TabIndex = 19;
+            lblTituloDatos.Text = "Datos de la Consulta";
+            lblTituloDatos.TextAlign = ContentAlignment.MiddleLeft;
+            // 
+            // pnlLista
+            // 
+            pnlLista.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            pnlLista.BackColor = Color.FromArgb(0, 140, 69);
+            pnlLista.Controls.Add(pnlListaInterior);
+            pnlLista.Location = new Point(34, 753);
+            pnlLista.Margin = new Padding(4, 5, 4, 5);
+            pnlLista.Name = "pnlLista";
+            pnlLista.Padding = new Padding(1, 2, 1, 2);
+            pnlLista.Size = new Size(1431, 447);
+            pnlLista.TabIndex = 3;
+            // 
+            // pnlListaInterior
+            // 
+            pnlListaInterior.BackColor = Color.White;
+            pnlListaInterior.Controls.Add(lblBuscar);
+            pnlListaInterior.Controls.Add(txtBuscar);
+            pnlListaInterior.Controls.Add(dgvLista);
+            pnlListaInterior.Controls.Add(lblTituloLista);
+            pnlListaInterior.Dock = DockStyle.Fill;
+            pnlListaInterior.Location = new Point(1, 2);
+            pnlListaInterior.Margin = new Padding(4, 5, 4, 5);
+            pnlListaInterior.Name = "pnlListaInterior";
+            pnlListaInterior.Size = new Size(1429, 443);
+            pnlListaInterior.TabIndex = 0;
+            // 
+            // lblBuscar
+            // 
+            lblBuscar.AutoSize = true;
+            lblBuscar.Font = new Font("Segoe UI", 10.5F);
+            lblBuscar.ForeColor = Color.FromArgb(20, 37, 28);
+            lblBuscar.Location = new Point(17, 88);
+            lblBuscar.Margin = new Padding(4, 0, 4, 0);
+            lblBuscar.Name = "lblBuscar";
+            lblBuscar.Size = new Size(79, 30);
+            lblBuscar.TabIndex = 0;
+            lblBuscar.Text = "Buscar:";
+            // 
+            // txtBuscar
+            // 
+            txtBuscar.BorderStyle = BorderStyle.FixedSingle;
+            txtBuscar.Font = new Font("Segoe UI", 10.5F);
+            txtBuscar.Location = new Point(114, 83);
+            txtBuscar.Margin = new Padding(4, 5, 4, 5);
+            txtBuscar.Name = "txtBuscar";
+            txtBuscar.PlaceholderText = "Buscar por mascota, motivo o veterinario...";
+            txtBuscar.Size = new Size(685, 35);
+            txtBuscar.TabIndex = 1;
+            txtBuscar.TextChanged += txtBuscar_TextChanged;
+            // 
+            // dgvLista
+            // 
+            dgvLista.AllowUserToAddRows = false;
+            dgvLista.AllowUserToDeleteRows = false;
+            dgvLista.AllowUserToResizeRows = false;
+            dgvLista.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvLista.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvLista.BackgroundColor = Color.White;
+            dgvLista.BorderStyle = BorderStyle.None;
+            dgvLista.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvLista.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(201, 242, 211);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(20, 37, 28);
+            dataGridViewCellStyle1.Padding = new Padding(6, 0, 0, 0);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(201, 242, 211);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(20, 37, 28);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.False;
+            dgvLista.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dgvLista.ColumnHeadersHeight = 38;
+            dgvLista.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgvLista.Columns.AddRange(new DataGridViewColumn[] { colListaID, colListaFecha, colListaMascota, colListaMotivo, colListaVeterinario });
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.White;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.5F);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(20, 37, 28);
+            dataGridViewCellStyle2.Padding = new Padding(6, 0, 0, 0);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(201, 242, 211);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(20, 37, 28);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvLista.DefaultCellStyle = dataGridViewCellStyle2;
+            dgvLista.EnableHeadersVisualStyles = false;
+            dgvLista.GridColor = Color.FromArgb(217, 224, 228);
+            dgvLista.Location = new Point(14, 147);
+            dgvLista.Margin = new Padding(4, 5, 4, 5);
+            dgvLista.MultiSelect = false;
+            dgvLista.Name = "dgvLista";
+            dgvLista.ReadOnly = true;
+            dgvLista.RowHeadersVisible = false;
+            dgvLista.RowHeadersWidth = 62;
+            dgvLista.RowTemplate.Height = 34;
+            dgvLista.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvLista.Size = new Size(1400, 280);
+            dgvLista.TabIndex = 2;
+            dgvLista.CellClick += dgvLista_CellClick;
+            // 
+            // colListaID
+            // 
+            colListaID.HeaderText = "ID";
+            colListaID.MinimumWidth = 8;
+            colListaID.Name = "colListaID";
+            colListaID.ReadOnly = true;
+            // 
+            // colListaFecha
+            // 
+            colListaFecha.HeaderText = "Fecha";
+            colListaFecha.MinimumWidth = 8;
+            colListaFecha.Name = "colListaFecha";
+            colListaFecha.ReadOnly = true;
+            // 
+            // colListaMascota
+            // 
+            colListaMascota.HeaderText = "Mascota";
+            colListaMascota.MinimumWidth = 8;
+            colListaMascota.Name = "colListaMascota";
+            colListaMascota.ReadOnly = true;
+            // 
+            // colListaMotivo
+            // 
+            colListaMotivo.HeaderText = "Motivo";
+            colListaMotivo.MinimumWidth = 8;
+            colListaMotivo.Name = "colListaMotivo";
+            colListaMotivo.ReadOnly = true;
+            // 
+            // colListaVeterinario
+            // 
+            colListaVeterinario.HeaderText = "Veterinario";
+            colListaVeterinario.MinimumWidth = 8;
+            colListaVeterinario.Name = "colListaVeterinario";
+            colListaVeterinario.ReadOnly = true;
+            // 
+            // lblTituloLista
+            // 
+            lblTituloLista.BackColor = Color.FromArgb(0, 77, 43);
+            lblTituloLista.Dock = DockStyle.Top;
+            lblTituloLista.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
+            lblTituloLista.ForeColor = Color.White;
+            lblTituloLista.Location = new Point(0, 0);
+            lblTituloLista.Margin = new Padding(4, 0, 4, 0);
+            lblTituloLista.Name = "lblTituloLista";
+            lblTituloLista.Padding = new Padding(17, 0, 0, 0);
+            lblTituloLista.Size = new Size(1429, 63);
+            lblTituloLista.TabIndex = 3;
+            lblTituloLista.Text = "Lista de Consultas";
+            lblTituloLista.TextAlign = ContentAlignment.MiddleLeft;
+            // 
+            // frmConsultas
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.White;
+            ClientSize = new Size(1500, 1233);
+            Controls.Add(lblTitulo);
+            Controls.Add(lblSubtitulo);
+            Controls.Add(btnVolver);
+            Controls.Add(pnlDatos);
+            Controls.Add(pnlLista);
+            FormBorderStyle = FormBorderStyle.None;
+            Margin = new Padding(4, 5, 4, 5);
+            Name = "frmConsultas";
+            Text = "Consultas";
+            Load += frmConsultas_Load;
+            pnlDatos.ResumeLayout(false);
+            pnlDatosInterior.ResumeLayout(false);
+            pnlDatosInterior.PerformLayout();
+            pnlLista.ResumeLayout(false);
+            pnlListaInterior.ResumeLayout(false);
+            pnlListaInterior.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvLista).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
